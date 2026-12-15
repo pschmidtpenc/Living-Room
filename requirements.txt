@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+matplotlib
+opencv-python
+moviepy
+pygame
+python-osc
+pyserial
